@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Conference ticket generator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="imgs">
+    <img src="assets/images/pattern-squiggly-line-top.svg" alt="" id="zig">
+    <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="" class="zig">
+    <img src="assets/images/pattern-lines.svg" alt="" class="lines">
+    <img src="assets/images/pattern-circle.svg" alt="" class="circle">
+  </div>
+
+  <div class="container">
+  <div class="logo">
+    <img src="assets/images/logo-mark.svg" alt="">
+    <h3>Coding Conf</h3>
+  </div>
+
+  <h1 id="main-title">
+    Your Journey to Coding Conf 2025 Starts Here!
+  </h1>
+  <p id="main-desc">
+    Secure your spot at next year's biggest coding conference.
+  </p>
+
+  <form id="ticketForm">
+    <label style="margin-bottom:8px;">Upload Avatar</label>
+    <div class="hum">
+      <label for="file" class="sect">
+        <img src="assets/images/icon-upload.svg" alt="" class="upload">
+        <p>Drag and drop or click to upload</p>
+      </label>
+      <input type="file" id="file" accept="image/png, image/jpeg" style="display:none;">
+    </div>
+    <small style="color:#ccc; margin-bottom:16px; display:block;">Upload your photo (JPG or PNG, max size: 500KB).</small>
+
+    <label for="fullname" style="align-self:flex-start;">Full Name</label>
+    <input type="text" id="fullname" required>
+
+    <label for="email" style="align-self:flex-start;">Email Address</label>
+    <input type="email" id="email" placeholder="example@email.com" required>
+
+    <label for="github" style="align-self:flex-start;">GitHub Username</label>
+    <input type="text" id="github" placeholder="@yourusername" required>
+
+    <button id="gen" type="submit">Generate My Ticket</button>
+  </form>
+
+  <div id="ticketSection" style="display:none; width:100%; text-align:center;">
+    <h1 style="margin-top:2rem;">
+      Congrats, <span id="ticketName" style="color:#ff8c80;"></span>!<br>
+      Your ticket is ready.
+    </h1>
+    <p>
+      We've emailed your ticket to <span id="ticketEmail" style="color:#ff8c80;"></span> and will send updates in the run up to the event.
+    </p>
+    <div class="ticket" style="margin:2rem auto; background:rgba(30,20,60,0.85); border-radius:18px; width:400px; padding:2rem; box-shadow:0 0 30px #ff8c80;">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:1rem;">
+        <img src="assets/images/logo-mark.svg" alt="" style="width:32px; height:32px;">
+        <span style="font-weight:700; font-size:1.2rem;">Coding Conf</span>
+      </div>
+      <div style="font-size:0.9rem; color:#ccc; margin-bottom:1rem;">Jan 31, 2025 / Austin, TX</div>
+      <div style="display:flex; align-items:center; gap:15px;">
+        <img id="ticketAvatar" src="assets/images/icon-upload.svg" alt="Avatar" style="width:56px; height:56px; border-radius:12px; border:2px solid #ff8c80;">
+        <div style="text-align:left;">
+          <div id="ticketFullName" style="font-weight:700; font-size:1.1rem;"></div>
+          <div id="ticketGithub" style="color:#ccc; font-size:0.95rem;"></div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem; color:#ff8c80; font-family:monospace; font-size:1.1rem;">#0609</div>
+    </div>
+  </div>
+</div>
+
+  <!-- Form starts -->
+
+
+
+
+  <!-- Form ends -->
+
+  <!-- Generated tickets starts -->
+
+  <!-- Congrats, Full Name! Your ticket is ready.
+
+  We've emailed your ticket to Email Address and will send updates in the run up to the event.
+
+  Coding Conf
+  Jan 31, 2025 / Austin, TX -->
+
+  <!-- Generated tickets ends -->
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+
+  <script src="js.js"></script>
+</body>
+
+</html>
